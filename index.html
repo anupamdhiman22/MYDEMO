@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brazilian Emmorce Company</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(120deg, #0a7c5a, #12c2a3);
+      color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    nav {
+      background: #064c37;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 10px;
+      display: inline-block;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: #ffffff;
+      padding: 35px;
+      margin-bottom: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #0a7c5a;
+    }
+    button {
+      background: #0a7c5a;
+      color: #fff;
+      border: none;
+      padding: 14px 22px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #08694c;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .product-card {
+      background: #f9fdfc;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    .product-card h3 {
+      margin-top: 0;
+      color: #064c37;
+    }
+    footer {
+      background: #064c37;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      width: 100%;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+      header h1 {
+        font-size: 24px;
+      }
+      .container {
+        padding: 15px;
+      }
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Brazilian Emmorce Company</h1>
+    <p>Connecting Global Trade with Brazilian Excellence</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container" id="home">
+    <div class="card">
+      <h2>Welcome to Brazilian Emmorce Company</h2>
+      <p>
+        We are a global trade and export company delivering premium Brazilian products
+        to international markets with trust, quality, and efficiency.
+      </p>
+      <button onclick="showMessage()">Explore Our Products</button>
+    </div>
+
+    <div class="card" id="about">
+      <h2>About Us</h2>
+      <p>
+        Brazilian Emmorce Company specializes in export-import services, sourcing
+        high-quality Brazilian goods and connecting them with global buyers.
+        This is a demo website built using HTML, CSS, and JavaScript.
+      </p>
+    </div>
+
+        <div class="card" id="services">
+      <h2>Our Services</h2>
+      <ul>
+        <li>Export & Import Consulting</li>
+        <li>Global Logistics Support</li>
+        <li>Market Research & Analysis</li>
+        <li>Trade Documentation & Compliance</li>
+      </ul>
+    </div>
+
+    <div class="card" id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: info@brazilianemmorce.com</p>
+      <p>Phone: +55 000 000 000</p>
+      <p>Location: Brazil (Global Operations)</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Brazilian Emmorce Company | Demo Website
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Thank you for your interest! This is a demo website built using HTML, CSS, and JavaScript.");
+    }
+  </script>
+  <!-- Chat bot code -->
+   
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+	createChat({
+		webhookUrl: 'https://anupam22trivision.app.n8n.cloud/webhook/345dfdb0-a7c1-4133-a1c5-ead36e58177a/chat'
+	});
+</script>
+</body>
+</html>
